@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.PrySky-Labs/voice-mic",
+  "title": "Voice Mic",
+  "description": "Voice dictation & any-language audio transcription MCP server with code hints.",
+  "version": "1.2.3",
+  "websiteUrl": "https://prysky.com",
+  "repository": {
+    "url": "https://github.com/PrySky-Labs/voice-mic",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/PrySky-Labs/voice-mic/releases/download/v1.2.3/voice-mic.mcpb",
+      "version": "1.2.3",
+      "fileSha256": "91306609e8b03c9cf2f26f29497c60d04b617b3511c4adac6f8223e992218b95",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

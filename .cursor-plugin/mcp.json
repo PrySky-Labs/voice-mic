@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "voice-mic": {
+      "command": "node",
+      "args": [
+        "mcp/server.js"
+      ]
+    }
+  }
+}

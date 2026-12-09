@@ -3,7 +3,7 @@
   "name": "io.github.PrySky-Labs/voice-mic",
   "title": "Voice Mic",
   "description": "Voice dictation & any-language audio transcription MCP server with code hints.",
-  "version": "1.2.3",
+  "version": "1.2.5",
   "websiteUrl": "https://prysky.com",
   "repository": {
     "url": "https://github.com/PrySky-Labs/voice-mic",
@@ -12,9 +12,9 @@
   "packages": [
     {
       "registryType": "mcpb",
-      "identifier": "https://github.com/PrySky-Labs/voice-mic/releases/download/v1.2.3/voice-mic.mcpb",
-      "version": "1.2.3",
-      "fileSha256": "91306609e8b03c9cf2f26f29497c60d04b617b3511c4adac6f8223e992218b95",
+      "identifier": "https://github.com/PrySky-Labs/voice-mic/releases/download/v1.2.5/voice-mic.mcpb",
+      "version": "1.2.5",
+      "fileSha256": "35b8b7ef198e3deab92e0713afb7915b5b6dc14ca94cd450afc235fcfd2a7f89",
       "transport": {
         "type": "stdio"
       }

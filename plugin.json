@@ -1,7 +1,7 @@
 {
   "name": "voice-mic",
   "displayName": "Voice Mic",
-  "version": "1.2.3",
+  "version": "1.2.5",
   "description": "Zero-dependency local voice dictation & audio transcription MCP server in any language with workspace filename spelling hints and Clean-Takes mode.",
   "logo": "assets/logo.svg",
   "author": {

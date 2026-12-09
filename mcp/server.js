@@ -2,7 +2,7 @@
 'use strict';
 const fs = require('fs');
 const core = require('../lib/voice-core');
-const SERVER_INFO = { name: 'voice-mic', version: '1.2.3' };
+const SERVER_INFO = { name: 'voice-mic', version: '1.2.5' };
 const TOOLS = [
   {
     name: 'voice_mic_status',
@@ -44,11 +44,14 @@ async function callTool(name, args) {
   if (name === 'voice_mic_status') {
     const k = core.resolveGeminiKey();
     const r = core.checkRecorderAvailability();
-    const vocab = core.collectWorkspaceVocabulary(args.directory || process.cwd(), 15);
+    const dir = args.directory || process.cwd();
+    const vocab = core.collectWorkspaceVocabulary(dir, 15);
+    const envs = core.detectHostEnvironments(dir);
     return [
       '=== Voice Mic Status (PrySky Labs) ===',
       'OS Recorder: ' + (r.available ? 'Ready' : 'Unavailable') + ' (' + r.backend + ')',
       'Gemini API Key: ' + (k.present ? ('Configured via ' + k.source) : 'Not set (add GEMINI_API_KEY to ~/.env)'),
+      'Detected Host Environments: ' + (envs.length ? envs.join(', ') : 'Standard MCP Host'),
       'Workspace Vocabulary Hints (' + vocab.length + '): ' + vocab.join(', ')
     ].join('\n');
   }

@@ -1,13 +1,13 @@
 {
   "name": "@prysky-labs/voice-mic",
-  "version": "1.2.5",
+  "version": "1.2.6",
   "description": "Zero-dependency local voice dictation & audio transcription MCP server in any language with workspace filename spelling hints and Clean-Takes mode.",
   "license": "MIT",
   "author": {
     "name": "PrySky Labs",
     "url": "https://prysky.com"
   },
-  "homepage": "https://prysky.com",
+  "homepage": "https://prysky.com/extensions/ai-voice-mic/",
   "repository": {
     "type": "git",
     "url": "https://github.com/PrySky-Labs/voice-mic.git"

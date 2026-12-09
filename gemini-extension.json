@@ -1,6 +1,6 @@
 {
   "name": "voice-mic",
-  "version": "1.2.5",
+  "version": "1.2.6",
   "description": "Voice Mic — Zero-dependency local voice dictation & audio transcription MCP server in any language with workspace filename spelling hints and Clean-Takes mode (by PrySky Labs).",
   "contextFileName": "rules/GEMINI.md",
   "mcpServers": {

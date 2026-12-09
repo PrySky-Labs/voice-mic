@@ -1,23 +1,23 @@
 {
-  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.PrySky-Labs/voice-mic",
-  "title": "Voice Mic",
-  "description": "Voice dictation & any-language audio transcription MCP server with code hints.",
-  "version": "1.2.5",
-  "websiteUrl": "https://prysky.com",
-  "repository": {
-    "url": "https://github.com/PrySky-Labs/voice-mic",
-    "source": "github"
-  },
-  "packages": [
-    {
-      "registryType": "mcpb",
-      "identifier": "https://github.com/PrySky-Labs/voice-mic/releases/download/v1.2.5/voice-mic.mcpb",
-      "version": "1.2.5",
-      "fileSha256": "35b8b7ef198e3deab92e0713afb7915b5b6dc14ca94cd450afc235fcfd2a7f89",
-      "transport": {
-        "type": "stdio"
-      }
-    }
-  ]
+    "$schema":  "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "name":  "io.github.PrySky-Labs/voice-mic",
+    "title":  "Voice Mic",
+    "description":  "Voice dictation \u0026 any-language audio transcription MCP server with code hints.",
+    "version":  "1.2.6",
+    "websiteUrl":  "https://prysky.com/extensions/ai-voice-mic/",
+    "repository":  {
+                       "url":  "https://github.com/PrySky-Labs/voice-mic",
+                       "source":  "github"
+                   },
+    "packages":  [
+                     {
+                         "registryType":  "mcpb",
+                         "identifier":  "https://github.com/PrySky-Labs/voice-mic/releases/download/v1.2.6/voice-mic.mcpb",
+                         "version":  "1.2.6",
+                         "fileSha256":  "bb28bc0b9eeac87327aa8b6b65d149471ca10f88062105f0f56a91bfb8d4bf6d",
+                         "transport":  {
+                                           "type":  "stdio"
+                                       }
+                     }
+                 ]
 }

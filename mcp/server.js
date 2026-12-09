@@ -2,7 +2,7 @@
 'use strict';
 const fs = require('fs');
 const core = require('../lib/voice-core');
-const SERVER_INFO = { name: 'voice-mic', version: '1.2.5' };
+const SERVER_INFO = { name: 'voice-mic', version: '1.2.6' };
 const TOOLS = [
   {
     name: 'voice_mic_status',
